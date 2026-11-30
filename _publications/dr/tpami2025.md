@@ -18,5 +18,6 @@ authors:
   - Li Erran Li
   - Michael Ying Yang
 links:
-  Website: https://sites.google.com/view/planner3d/
+  Paper: https://ieeexplore.ieee.org/abstract/document/11136157
+  Webpage: https://sites.google.com/view/planner3d/
 ---
