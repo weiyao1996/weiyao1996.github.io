@@ -16,5 +16,5 @@ authors:
   - George Vosselman
   - Michael Ying Yang
 links:
-  Website: https://openaccess.thecvf.com/content/ICCV2023W/AI3DCC/html/Wei_BuilDiff_3D_Building_Shape_Generation_Using_Single-Image_Conditional_Point_Cloud_ICCVW_2023_paper.html
+  Paper: https://openaccess.thecvf.com/content/ICCV2023W/AI3DCC/html/Wei_BuilDiff_3D_Building_Shape_Generation_Using_Single-Image_Conditional_Point_Cloud_ICCVW_2023_paper.html
 ---
